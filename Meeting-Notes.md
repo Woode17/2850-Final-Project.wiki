@@ -9,18 +9,18 @@
 - **Participants:** Enzo, Ted, Hanning, Chen  
 
 ### Previous Actions
-N/A  
+N/A
 
 ### New Actions
-| Action                             | Owner | Due        | Expected Outcome                              |
-|------------------------------------|-------|------------|-----------------------------------------------|
-| Create Personas                    | Team  | 25/02/2026 | Help influence design of web app              |
-| Create User Stories                | Team  | 25/02/2026 | Help influence design of web app              |
-| Plan Breakdown of Project          | Team  | 25/02/2026 | Ensure agreement on project structure         |
-| Create Questions for Product Owner | Team  | 25/02/2026 | Better understanding of requirements          |
+| Action                             | Owner | Due        | Expected Outcome                      |
+|------------------------------------|-------|------------|--------------------------------------|
+| Create Personas                    | Team  | 25/02/2026 | Influence design of web app          |
+| Create User Stories                | Team  | 25/02/2026 | Influence design of web app          |
+| Plan Breakdown of Project          | Team  | 25/02/2026 | Agree on project structure           |
+| Create Questions for Product Owner | Team  | 25/02/2026 | Clarify requirements                 |
 
 ### Discussion Points
-- How user stories and personas will influence the project  
+- How user stories and personas influence the project  
 - Meeting with the product owner  
 
 ---
@@ -32,26 +32,26 @@ N/A
 - **Participants:** Enzo, Ted, Hanning, Chen  
 
 ### Previous Actions
-| Action                    | Owner | Status | Notes                                      |
-|---------------------------|-------|--------|--------------------------------------------|
-| Create Personas           | Team  | Done   | Each person created at least 1 persona     |
-| Create User Stories       | Team  | Done   | Each person created at least 3 stories     |
-| Plan Breakdown of Project | Team  | Done   | Project structure and tech stack created   |
-| Questions for Product Owner | Team | Done | Improved understanding of requirements     |
+| Action                      | Owner | Status | Notes                              |
+|-----------------------------|-------|--------|------------------------------------|
+| Create Personas             | Team  | Done   | Each member created at least one   |
+| Create User Stories         | Team  | Done   | Each member created multiple       |
+| Plan Breakdown of Project   | Team  | Done   | Agreed on structure and tech stack |
+| Questions for Product Owner | Team  | Done   | Requirements clarified             |
 
 ### New Actions
-| Action                      | Owner | Due        | Expected Outcome                              |
-|-----------------------------|-------|------------|-----------------------------------------------|
-| Setup backend scaffold      | Enzo  | 04/03/2026 | Backend set up with Gradle wrapper            |
-| Create Wireframes           | Ted   | 04/03/2026 | Foundation for UI design                      |
-| Create ERD                  | Enzo  | 04/03/2026 | Define data structure and relationships       |
-| Setup frontend scaffold     | Ted   | 04/03/2026 | Frontend set up with Vite + React             |
+| Action                  | Owner | Due        | Expected Outcome            |
+|-------------------------|-------|------------|-----------------------------|
+| Setup backend scaffold  | Enzo  | 04/03/2026 | Backend initialised         |
+| Create Wireframes       | Ted   | 04/03/2026 | UI design foundation        |
+| Create ERD              | Enzo  | 04/03/2026 | Data relationships defined  |
+| Setup frontend scaffold | Ted   | 04/03/2026 | React + Vite setup complete |
 
 ### Discussion Points
-- Responsibilities for different parts of the system  
+- Role allocation  
 - API choice for flight data  
-- Frontend and backend interaction  
-- SQL database selection and setup  
+- Frontend/backend interaction  
+- Database selection  
 
 ---
 
@@ -62,23 +62,23 @@ N/A
 - **Participants:** Enzo, Ted, Hanning, Chen  
 
 ### Previous Actions
-| Action                  | Owner | Status      | Notes                                                                 |
-|--------------------------|-------|-------------|----------------------------------------------------------------------|
-| Setup backend scaffold   | Enzo  | Done        | Backend code uploaded to GitHub for team use                         |
-| Create Wireframes        | Ted   | In Progress | Some pages still incomplete                                          |
-| Create ERD               | Enzo  | Done        | Database ready for implementation                                    |
-| Setup frontend scaffold  | Ted   | Done        | Frontend code available for team                                     |
+| Action                   | Owner | Status      | Notes                      |
+|--------------------------|-------|-------------|----------------------------|
+| Setup backend scaffold   | Enzo  | Done        | Uploaded to GitHub         |
+| Create Wireframes        | Ted   | In Progress | Some pages incomplete      |
+| Create ERD               | Enzo  | Done        | Ready for implementation   |
+| Setup frontend scaffold  | Ted   | Done        | Available for team         |
 
 ### New Actions
-| Action                                   | Owner | Due        | Expected Outcome                              |
-|------------------------------------------|-------|------------|-----------------------------------------------|
-| Setup Database                           | Enzo  | 11/03/2026 | Database set up on Supabase and added to repo |
-| Develop Homepage & Booking System        | Ted   | 11/03/2026 | Functional homepage and booking system        |
+| Action                            | Owner | Due        | Expected Outcome            |
+|-----------------------------------|-------|------------|-----------------------------|
+| Setup Database                    | Enzo  | 11/03/2026 | Supabase integrated         |
+| Develop Homepage & Booking System | Ted   | 11/03/2026 | Core UI functionality built |
 
 ### Discussion Points
-- Setting up and integrating the database  
-- Frontend and backend responsibilities  
-- Begin development of application features  
+- Database integration  
+- System responsibilities  
+- Start feature development  
 
 ---
 
@@ -89,17 +89,17 @@ N/A
 - **Participants:** Ted, Hanning, Chen  
 
 ### Previous Actions
-| Action                                | Owner | Status | Notes                                              |
-|---------------------------------------|-------|--------|----------------------------------------------------|
-| Setup Database                        | Enzo  | Done   | Supabase database integrated into backend          |
-| Develop Homepage & Booking System     | Ted   | Done   | Built according to wireframes                      |
+| Action                            | Owner | Status | Notes                      |
+|-----------------------------------|-------|--------|----------------------------|
+| Setup Database                    | Enzo  | Done   | Integrated with backend    |
+| Develop Homepage & Booking System | Ted   | Done   | Matches wireframes         |
 
 ### New Actions
-| Action                                                         | Owner   | Due        | Expected Outcome                                      |
-|----------------------------------------------------------------|---------|------------|-------------------------------------------------------|
-| Update frontend README                                         | Ted     | 11/03/2026 | Backend devs understand frontend requirements          |
-| Backend code for user login                                    | Hanning | 18/03/2026 | Store login data in database                           |
-| Debug Supabase & error handling                                | Enzo    | 17/03/2026 | Ensure smooth DB interaction                           |
+| Action                         | Owner   | Due        | Expected Outcome        |
+|--------------------------------|---------|------------|--------------------------|
+| Update frontend README         | Ted     | 11/03/2026 | Clear documentation      |
+| Backend login functionality    | Hanning | 18/03/2026 | Store user credentials   |
+| Debug Supabase & error handling| Enzo    | 17/03/2026 | Stable DB interactions   |
 
 ---
 
@@ -110,38 +110,37 @@ N/A
 - **Participants:** Ted, Hanning, Chen  
 
 ### Previous Actions
-| Action                                                | Owner | Status | Notes                                              |
-|-------------------------------------------------------|-------|--------|----------------------------------------------------|
-| GitHub flow control discussion                        | Ted   | Done   | Agreed on proper workflow and dev branch usage     |
+| Action                     | Owner | Status | Notes                          |
+|----------------------------|-------|--------|--------------------------------|
+| GitHub workflow discussion | Ted   | Done   | Dev branch strategy agreed     |
 
 ### New Actions
-| Action                                                     | Owner            | Due        | Expected Outcome                                      |
-|------------------------------------------------------------|------------------|------------|-------------------------------------------------------|
-| Generate price calculator (distance-based)                 | Enzo             | 17/03/2026 | Ticket pricing function implemented                   |
-| Calculate total & available seats                          | Enzo             | 18/03/2026 | Seat tracking system working                          |
-| Format API flight data for frontend                        | Hanning          | 17/03/2026 | Data usable by frontend                               |
-| Use hardcoded data for testing                             | Chen + Hanning   | 18/03/2026 | Reduce API usage during development                   |
-| Ensure frontend-backend communication (JSON/GET requests)  | Team             | 18/03/2026 | Standardised data exchange                            |
+| Action                                                    | Owner          | Due        | Expected Outcome          |
+|-----------------------------------------------------------|----------------|------------|---------------------------|
+| Generate price calculator (distance-based)                | Enzo           | 17/03/2026 | Ticket pricing implemented|
+| Calculate total & available seats                         | Enzo           | 18/03/2026 | Seat tracking working     |
+| Format API flight data for frontend                       | Hanning        | 17/03/2026 | Frontend-ready data       |
+| Use hardcoded data for testing                            | Chen + Hanning | 18/03/2026 | Reduced API usage         |
+| Ensure frontend-backend communication (JSON/GET requests) | Team           | 18/03/2026 | Standardised exchange     |
 
+---
 
+## Week 5 – Meeting 1
 
+### Info
+- **Date:** 18/03/2026  
+- **Participants:** Enzo, Chen, Hanning  
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Got you — here it is <strong>exactly in your format</strong>, clean and ready to paste into GitHub Wiki:</p><hr><h2>Week 5 – Meeting 1</h2><h3>Info</h3><ul><li><p><strong>Date:</strong> 18/03/2026</p></li><li><p><strong>Participants:</strong> Enzo, Chen, Hanning</p></li></ul><h3>Previous Actions</h3>
-Action | Owner | Status | Notes
--- | -- | -- | --
-Added CSV flight schedule data and airport data | Chen | Done | Provides base dataset for backend and database
-Increased database connection pool capacity | Enzo | Done | Supports higher number of concurrent users
-Created backend login page logic | Hanning | Done | Authentication system implemented
+### Previous Actions
+| Action                                      | Owner   | Status | Notes                      |
+|---------------------------------------------|---------|--------|----------------------------|
+| Added CSV flight and airport data           | Chen    | Done   | Base dataset added         |
+| Increased database pool capacity            | Enzo    | Done   | Supports more users        |
+| Implemented backend login logic             | Hanning | Done   | Authentication working     |
 
-<hr><p>If you want, I can also:</p><ul><li><p>standardise naming (e.g. always “Implemented” vs “Created”)</p></li><li><p>or generate <strong>Week 5 – Meeting 2 template blank</strong> so you can just fill it in next time 👍</p></li></ul></body></html><!--EndFragment-->
-</body>
-</html><html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Got you — here it is <strong>exactly in your format</strong>, clean and ready to paste into GitHub Wiki:</p><hr><h2>Week 5 – Meeting 1</h2><h3>Info</h3><ul><li><p><strong>Date:</strong> 18/03/2026</p></li><li><p><strong>Participants:</strong> Enzo, Chen, Hanning</p></li></ul><h3>Previous Actions</h3>
-Action | Owner | Status | Notes
--- | -- | -- | --
-Added CSV flight schedule data and airport data | Chen | Done | Provides base dataset for backend and database
-Increased database connection pool capacity | Enzo | Done | Supports higher number of concurrent users
-Created backend login page logic | Hanning | Done | Authentication system implemented
+### New Actions
+| Action                                      | Owner   | Due        | Expected Outcome          |
+|---------------------------------------------|---------|------------|---------------------------|
+| Populate database tables with flight data   | Enzo    | 21/03/2026 | Structured DB             |
+| Implement flight scheduler logic in Ktor    | Chen    | 21/03/2026 | Scheduling functional     |
+| Develop booking page logic                  | Hanning | 21/03/2026 | Booking system operational|
