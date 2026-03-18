@@ -122,3 +122,26 @@ N/A
 | Format API flight data for frontend                        | Hanning          | 17/03/2026 | Data usable by frontend                               |
 | Use hardcoded data for testing                             | Chen + Hanning   | 18/03/2026 | Reduce API usage during development                   |
 | Ensure frontend-backend communication (JSON/GET requests)  | Team             | 18/03/2026 | Standardised data exchange                            |
+
+
+
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Got you — here it is <strong>exactly in your format</strong>, clean and ready to paste into GitHub Wiki:</p><hr><h2>Week 5 – Meeting 1</h2><h3>Info</h3><ul><li><p><strong>Date:</strong> 18/03/2026</p></li><li><p><strong>Participants:</strong> Enzo, Chen, Hanning</p></li></ul><h3>Previous Actions</h3>
+Action | Owner | Status | Notes
+-- | -- | -- | --
+Added CSV flight schedule data and airport data | Chen | Done | Provides base dataset for backend and database
+Increased database connection pool capacity | Enzo | Done | Supports higher number of concurrent users
+Created backend login page logic | Hanning | Done | Authentication system implemented
+
+<hr><p>If you want, I can also:</p><ul><li><p>standardise naming (e.g. always “Implemented” vs “Created”)</p></li><li><p>or generate <strong>Week 5 – Meeting 2 template blank</strong> so you can just fill it in next time 👍</p></li></ul></body></html><!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Got you — here it is <strong>exactly in your format</strong>, clean and ready to paste into GitHub Wiki:</p><hr><h2>Week 5 – Meeting 1</h2><h3>Info</h3><ul><li><p><strong>Date:</strong> 18/03/2026</p></li><li><p><strong>Participants:</strong> Enzo, Chen, Hanning</p></li></ul><h3>Previous Actions</h3>
+Action | Owner | Status | Notes
+-- | -- | -- | --
+Added CSV flight schedule data and airport data | Chen | Done | Provides base dataset for backend and database
+Increased database connection pool capacity | Enzo | Done | Supports higher number of concurrent users
+Created backend login page logic | Hanning | Done | Authentication system implemented
