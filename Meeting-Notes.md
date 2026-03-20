@@ -107,7 +107,7 @@ N/A
 
 ### Info
 - **Date:** 14/03/2026  
-- **Participants:** Ted, Hanning, Chen  
+- **Participants:** Enzo, Ted, Hanning, Chen  
 
 ### Previous Actions
 | Action                     | Owner | Status | Notes                          |
@@ -122,6 +122,7 @@ N/A
 | Format API flight data for frontend                       | Hanning        | 17/03/2026 | Frontend-ready data       |
 | Use hardcoded data for testing                            | Chen + Hanning | 18/03/2026 | Reduced API usage         |
 | Ensure frontend-backend communication (JSON/GET requests) | Team           | 18/03/2026 | Standardised exchange     |
+| Add CI/CD tools using GitHub Actions                      | Ted            | 18/03/2026 | Automated testing         |
 
 ---
 
@@ -137,6 +138,8 @@ N/A
 | Added CSV flight and airport data           | Chen    | Done   | Base dataset added         |
 | Increased database pool capacity            | Enzo    | Done   | Supports more users        |
 | Implemented backend login logic             | Hanning | Done   | Authentication working     |
+| Add CI/CD tools using GitHub Actions        | Ted     | Done   | Automated testing          |
+
 
 ### New Actions
 | Action                                      | Owner   | Due        | Expected Outcome          |
