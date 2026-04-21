@@ -147,3 +147,23 @@ N/A
 | Populate database tables with flight data   | Enzo    | 21/03/2026 | Structured DB             |
 | Implement flight scheduler logic in Ktor    | Chen    | 21/03/2026 | Scheduling functional     |
 | Develop booking page logic                  | Hanning | 21/03/2026 | Booking system operational|
+
+## Week 6 – Meeting 1
+
+### Info
+- **Date:** 25/03/2026  
+- **Participants:** Ted, Enzo, Chen, Hanning  
+
+### Previous Actions
+| Action                                      | Owner   | Status | Notes                      |
+|---------------------------------------------|---------|--------|----------------------------|
+| Populate database tables with flight data   | Enzo    | Done   | Structured DB              |
+| Implement flight scheduler logic in Ktor    | Chen    | Done   | Scheduling functional      |
+| Develop booking page logic                  | Hanning | Done   | Booking system operational |
+
+
+### New Actions
+| Action                                      | Owner   | Due        | Expected Outcome          |
+|---------------------------------------------|---------|------------|---------------------------|
+| Develop admin pages                         | Ted     | 01/04/2026 | Completed frontend        |
+| Implement dynamic popular destinations on home page    | Ted & Hanning | 25/04/2026 | User can actually see popular destinations |
