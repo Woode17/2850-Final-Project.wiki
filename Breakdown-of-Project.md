@@ -67,17 +67,22 @@ React Front End
 Ktor REST API
 ↓
 Supabase PostgreSQL Database
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Layer | Technology | Description / Responsibility
--- | -- | --
-Front End | React | Responsible for rendering the user interface, handling user interactions, and sending requests to the backend API.
-Back End | Ktor | Handles application logic, validates input, processes requests, and exposes RESTful API endpoints.
-Database | Supabase | Provides a managed PostgreSQL database for storing and managing flights, bookings, users, and related data.
+System Architecture Overview
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+The system is structured into three main layers, each with a clear responsibility:
+
+### Front End (React)
+This layer is responsible for rendering the user interface and handling all user interactions. It collects input from users (such as flight searches and booking details) and communicates with the backend via HTTP requests.
+### Back End (Ktor)
+This layer manages the core application logic. It processes requests from the front end, validates data, applies business rules, and exposes RESTful API endpoints. It also acts as the bridge between the front end and the database.
+### Database (Supabase)
+This layer is responsible for persistent data storage. It uses a PostgreSQL database to store and manage structured data such as flights, bookings, users, and payments, ensuring data integrity and consistency across the system.
+System Architecture Layers (Technical Description)
+### Presentation Layer – React
+Implements the client-side interface, manages application state, and sends/receives data from the backend through API calls.
+### Application Layer – Ktor
+Handles business logic, request routing, validation, and communication between the presentation layer and the data layer.
+### Data Layer – Supabase
+Provides a managed PostgreSQL database for storing relational data, supporting queries, constraints, and reliable data persistence.
 
 This project is about building a full flight booking web application for a new airline, aimed at making things easy for both customers and staff. The system is split into three main parts: a booking system where users can search for flights, enter their details, and make reservations; a management system that helps staff keep track of bookings, flight availability, and generate useful reports; and a user interaction system that lets customers manage their bookings, request changes or cancellations, and stay updated through notifications. On top of the core features, there’s also room to add extra functionality like seat selection, a mobile app, or visual tools—to make the system more advanced and achieve higher marks.
