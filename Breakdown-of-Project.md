@@ -70,11 +70,11 @@ Supabase PostgreSQL Database
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
-Layer | Technology | Responsibility
+Layer | Technology | Description / Responsibility
 -- | -- | --
-Front end | React | Displays the interface and collects user input
-Back end | Ktor | Handles logic, validation, and API routes
-Database | Supabase | Stores flights, bookings, users, and payments
+Front End | React | Responsible for rendering the user interface, handling user interactions, and sending requests to the backend API.
+Back End | Ktor | Handles application logic, validates input, processes requests, and exposes RESTful API endpoints.
+Database | Supabase | Provides a managed PostgreSQL database for storing and managing flights, bookings, users, and related data.
 
 </body></html><!--EndFragment-->
 </body>
