@@ -1,6 +1,6 @@
-Questions for our Product Owner: 
+# Questions for our Product Owner: 
 
- Scope & Launch Priorities 
+##  Scope & Launch Priorities 
 
     What features are mandatory for launch, and what can be considered optional enhancements? 
 
@@ -16,7 +16,7 @@ Questions for our Product Owner:
 
  
 
- Booking Flow & User Experience 
+##  Booking Flow & User Experience 
 
     What are the non-negotiable steps in the booking process? 
 
@@ -26,7 +26,7 @@ Questions for our Product Owner:
 
     Do we need to include secure payment and if so is 2fa required 
 
-Flight Changes & Notifications 
+## Flight Changes & Notifications 
 
     What notification channels are required at launch (email, in-app, push)? 
 
@@ -34,7 +34,7 @@ Flight Changes & Notifications
 
     Should partial cancellations (one passenger in a group) be supported? 
 
- Management System 
+##  Management System 
 
     Which reports are essential at launch? 
 
@@ -42,12 +42,12 @@ Flight Changes & Notifications
 
     Should reports be exportable (CSV/PDF) or dashboard-only? 
 
- Constraints & Technical Expectations 
+##  Constraints & Technical Expectations 
 
     Are there limits on passengers per booking or how far in advance flights can be booked? 
 
     Are there compliance or security standards we must simulate (e.g., data protection, payment security)? 
 
-Success Criteria 
+## Success Criteria 
 
     How will you measure success—conversion rate, performance speed, usability, reporting accuracy, or something else? 
