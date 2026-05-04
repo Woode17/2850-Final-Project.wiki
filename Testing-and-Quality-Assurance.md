@@ -195,3 +195,43 @@ Frontend tests were run using:
 ```bash
 cd Frontend
 npm test -- --run
+
+## Test Execution
+Backend tests were run using:
+
+```bash
+cd backend
+.\gradlew.bat compileKotlin
+
+## Outcomes
+The testing work improved confidence in:
+
+authentication flows
+booking submission
+admin login
+API request handling
+loyalty calculations
+route validation
+user-facing booking flow behaviour
+It also made the project easier to maintain, because new changes could be checked against existing automated tests.
+
+## Limitations
+While testing coverage was improved, there are still areas that could be extended in future work:
+
+more database-backed backend integration tests
+deeper end-to-end automation
+more security-focused test cases
+higher coverage on admin workflows
+fuller automated testing of the route map component
+Future Improvements
+Future testing improvements could include:
+
+setting up a dedicated backend test database
+adding CI to run tests automatically on pull requests
+expanding backend integration testing for booking and loyalty endpoints
+adding more accessibility testing
+increasing route-map and multi-leg booking test coverage
+
+## Summary
+Testing and quality assurance were an important part of development, not something added only at the end. The project used both automated and manual testing to validate functionality, improve reliability and catch issues across the frontend and backend. This supported a more stable final system and demonstrated good software engineering practice.
+
