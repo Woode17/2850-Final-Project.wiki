@@ -1,3 +1,4 @@
+```md
 # Testing and Quality Assurance
 
 ## Overview
@@ -6,7 +7,7 @@ Testing was used throughout the project to improve reliability, catch regression
 Our testing approach combined:
 - frontend unit and page-flow tests
 - frontend API integration-style tests
-- backend unit/service tests
+- backend unit and service tests
 - backend route-level integration tests
 - manual journey testing for full user flows
 - validation and error-handling checks
@@ -56,7 +57,7 @@ The following tools were used:
 - **Kotlin test**  
   Used for backend unit tests.
 - **Ktor test host**  
-  Used for lightweight backend route/integration tests.
+  Used for lightweight backend route and integration tests.
 - **Gradle**  
   Used to run backend tests.
 - **npm / Vitest CLI**  
@@ -65,7 +66,7 @@ The following tools were used:
 ## Frontend Testing
 Frontend tests are located in the `Frontend/src/tests` folder.
 
-### Areas covered
+### Areas Covered
 The frontend test suite covers:
 - utility functions such as formatting and seat pricing
 - API request helpers
@@ -74,11 +75,11 @@ The frontend test suite covers:
 - booking flow validation
 - booking flow successful payment and submission
 
-### Example frontend test cases
+### Example Frontend Test Cases
 Examples of tested behaviour include:
 - price formatting returns the correct currency string
 - stop labels display correctly for direct and indirect flights
-- seat pricing changes depending on seat position and class
+- seat pricing changes depending on seat position and travel class
 - login shows an error when credentials are invalid
 - successful login stores the user session and navigates correctly
 - admin login stores the admin token and opens the dashboard
@@ -86,7 +87,7 @@ Examples of tested behaviour include:
 - booking flow submits correctly when payment details are valid
 - API helpers attach user or admin bearer tokens correctly
 
-### Frontend test files
+### Frontend Test Files
 Examples include:
 - `frontend.test.jsx`
 - `integration.test.jsx`
@@ -97,7 +98,7 @@ These cover both lower-level logic and realistic user-facing page interactions.
 ## Backend Testing
 Backend tests are located in `backend/src/test/kotlin`.
 
-### Areas covered
+### Areas Covered
 The backend tests cover:
 - admin login token generation and validation
 - user token parsing and profile token handling
@@ -106,7 +107,7 @@ The backend tests cover:
 - CSV schedule loading
 - route-level request validation for selected API endpoints
 
-### Example backend test cases
+### Example Backend Test Cases
 Examples of tested behaviour include:
 - admin login returns a token for valid credentials
 - invalid admin tokens are rejected
@@ -117,7 +118,7 @@ Examples of tested behaviour include:
 - booking status labels are mapped to user-friendly values
 - empty request bodies are rejected before business logic runs
 
-### Backend integration-style testing
+### Backend Integration-Style Testing
 Route-level tests were added using Ktor’s testing support to verify basic API behaviour such as:
 - admin authentication endpoint returns success with valid credentials
 - auth endpoint rejects empty payloads
@@ -128,7 +129,7 @@ This gives confidence that route validation works as expected even before databa
 ## Manual Testing
 Automated testing was supported by manual testing of the most important user journeys.
 
-### Key manual journeys tested
+### Key Manual Journeys Tested
 - searching for flights
 - selecting fares and completing a booking
 - logging in and restoring a session
@@ -141,7 +142,7 @@ Automated testing was supported by manual testing of the most important user jou
 - exporting CSV data
 - viewing route maps in bookings and review pages
 
-### Why manual testing was still necessary
+### Why Manual Testing Was Still Necessary
 Some aspects of the system are better checked manually, especially:
 - UI polish
 - layout and responsiveness
@@ -187,7 +188,7 @@ Examples:
 - server-side validation is used for booking and loyalty actions
 - cancelled or checked-in bookings are prevented from invalid actions
 
-Although the project uses a simplified custom token approach rather than production JWT/session security, testing still ensured that the implemented auth flow behaved consistently.
+Although the project uses a simplified custom token approach rather than production JWT or session security, testing still ensured that the implemented auth flow behaved consistently.
 
 ## Test Execution
 Frontend tests were run using:
@@ -195,43 +196,57 @@ Frontend tests were run using:
 ```bash
 cd Frontend
 npm test -- --run
+```
 
-## Test Execution
 Backend tests were run using:
 
 ```bash
 cd backend
+.\gradlew.bat test
+```
+
+Backend compile verification was also used to confirm Kotlin changes remained valid:
+
+```bash
+cd backend
 .\gradlew.bat compileKotlin
+```
+
+Frontend build verification was also used as part of quality assurance:
+
+```bash
+cd Frontend
+npm run build
+```
 
 ## Outcomes
 The testing work improved confidence in:
+- authentication flows
+- booking submission
+- admin login
+- API request handling
+- loyalty calculations
+- route validation
+- user-facing booking flow behaviour
 
-authentication flows
-booking submission
-admin login
-API request handling
-loyalty calculations
-route validation
-user-facing booking flow behaviour
 It also made the project easier to maintain, because new changes could be checked against existing automated tests.
 
 ## Limitations
 While testing coverage was improved, there are still areas that could be extended in future work:
+- more database-backed backend integration tests
+- deeper end-to-end automation
+- more security-focused test cases
+- higher coverage on admin workflows
+- fuller automated testing of the route map component
 
-more database-backed backend integration tests
-deeper end-to-end automation
-more security-focused test cases
-higher coverage on admin workflows
-fuller automated testing of the route map component
-Future Improvements
+## Future Improvements
 Future testing improvements could include:
-
-setting up a dedicated backend test database
-adding CI to run tests automatically on pull requests
-expanding backend integration testing for booking and loyalty endpoints
-adding more accessibility testing
-increasing route-map and multi-leg booking test coverage
+- setting up a dedicated backend test database
+- adding CI to run tests automatically on pull requests
+- expanding backend integration testing for booking and loyalty endpoints
+- adding more accessibility testing
+- increasing route-map and multi-leg booking test coverage
 
 ## Summary
-Testing and quality assurance were an important part of development, not something added only at the end. The project used both automated and manual testing to validate functionality, improve reliability and catch issues across the frontend and backend. This supported a more stable final system and demonstrated good software engineering practice.
-
+Testing and quality assurance were an important part of development, not something added only at the end. The project used both automated and manual testing to validate functionality, improve reliability, and catch issues across the frontend and backend. This supported a more stable final system and demonstrated good software engineering practice.
+```
