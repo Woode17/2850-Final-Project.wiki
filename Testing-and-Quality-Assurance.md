@@ -1,4 +1,3 @@
-```md
 # Testing and Quality Assurance
 
 ## Overview
