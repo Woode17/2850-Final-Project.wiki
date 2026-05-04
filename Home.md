@@ -1,7 +1,7 @@
 # Project Overview - LEEDSAIR
 This project is a full-stack flight booking system built with a React frontend and a Kotlin/Ktor backend. It supports flight search, booking, check-in, manage booking, loyalty rewards, admin reporting, and more.
 
-We produced an adjacent file on Google Docs and then transferred the notes over.
+For this Wiki , we produced an adjacent file on Google Docs and then transferred the notes over.
 
 ## Team
 Ted Ward
