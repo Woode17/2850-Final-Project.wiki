@@ -116,7 +116,7 @@ Brian Davies, 21 years old, student looking for bargain tickets for travel in we
 
  
 
-## 4)Role and context: 
+## 4) Role and context: 
 
 Sarah Thompson, 28 years old. She is a marketing professional who travels internationally 3–4 times per month. She books flights primarily on her mobile device or tablet while on-the-go, sometimes between meetings or at the airport. 
 
