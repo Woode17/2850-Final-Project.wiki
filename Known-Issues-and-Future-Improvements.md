@@ -1,4 +1,3 @@
-```md
 # Known Issues and Future Improvements
 
 ## Overview
