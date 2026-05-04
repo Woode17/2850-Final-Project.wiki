@@ -1,8 +1,6 @@
 # Sprint Development Log
 
 ## Overview
-This page records the development of the flight booking project across multiple sprints.
-
 This sprint log provides evidence of:
 - incremental development
 - planning and implementation over time
