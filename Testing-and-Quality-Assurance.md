@@ -1,7 +1,7 @@
 ```md
-# <span style="color:white;">Testing and Quality Assurance</span>
+# Testing and Quality Assurance
 
-## <span style="color:white;">Overview</span>
+## Overview
 Testing was used throughout the project to improve reliability, catch regressions, and verify that both the frontend and backend behaved as expected. Because this system includes customer booking flows, authentication, loyalty features, admin tools, and route visualisation, testing was important to ensure that changes in one area did not break another.
 
 Our testing approach combined:
@@ -14,10 +14,10 @@ Our testing approach combined:
 
 The goal was not only to prove that the system worked, but also to reduce unknown behaviour and improve confidence when adding new features.
 
-## <span style="color:white;">Testing Strategy</span>
+## Testing Strategy
 The team used a layered testing strategy.
 
-### <span style="color:white;">1. Frontend tests</span>
+### 1. Frontend tests
 Frontend testing focused on:
 - utility functions
 - reusable components
@@ -27,7 +27,7 @@ Frontend testing focused on:
 
 This helped ensure that the React UI behaved correctly from the user’s perspective.
 
-### <span style="color:white;">2. Backend tests</span>
+### 2. Backend tests
 Backend testing focused on:
 - authentication token handling
 - admin authentication
@@ -37,7 +37,7 @@ Backend testing focused on:
 
 This helped verify business rules and important backend behaviour.
 
-### <span style="color:white;">3. Manual testing</span>
+### 3. Manual testing
 Manual testing was used for:
 - full booking journeys
 - manage booking flows
@@ -48,7 +48,7 @@ Manual testing was used for:
 
 Manual testing was especially useful for user experience, layout, and end-to-end journeys that cross multiple parts of the system.
 
-## <span style="color:white;">Tools Used</span>
+## Tools Used
 The following tools were used:
 - **Vitest**  
   Used for frontend automated testing.
@@ -63,10 +63,10 @@ The following tools were used:
 - **npm / Vitest CLI**  
   Used to run frontend tests.
 
-## <span style="color:white;">Frontend Testing</span>
+## Frontend Testing
 Frontend tests are located in the `Frontend/src/tests` folder.
 
-### <span style="color:white;">Areas Covered</span>
+### Areas Covered
 The frontend test suite covers:
 - utility functions such as formatting and seat pricing
 - API request helpers
@@ -75,7 +75,7 @@ The frontend test suite covers:
 - booking flow validation
 - booking flow successful payment and submission
 
-### <span style="color:white;">Example Frontend Test Cases</span>
+### Example Frontend Test Cases
 Examples of tested behaviour include:
 - price formatting returns the correct currency string
 - stop labels display correctly for direct and indirect flights
@@ -87,7 +87,7 @@ Examples of tested behaviour include:
 - booking flow submits correctly when payment details are valid
 - API helpers attach user or admin bearer tokens correctly
 
-### <span style="color:white;">Frontend Test Files</span>
+### Frontend Test Files
 Examples include:
 - `frontend.test.jsx`
 - `integration.test.jsx`
@@ -95,10 +95,10 @@ Examples include:
 
 These cover both lower-level logic and realistic user-facing page interactions.
 
-## <span style="color:white;">Backend Testing</span>
+## Backend Testing
 Backend tests are located in `backend/src/test/kotlin`.
 
-### <span style="color:white;">Areas Covered</span>
+### Areas Covered
 The backend tests cover:
 - admin login token generation and validation
 - user token parsing and profile token handling
@@ -107,7 +107,7 @@ The backend tests cover:
 - CSV schedule loading
 - route-level request validation for selected API endpoints
 
-### <span style="color:white;">Example Backend Test Cases</span>
+### Example Backend Test Cases
 Examples of tested behaviour include:
 - admin login returns a token for valid credentials
 - invalid admin tokens are rejected
@@ -118,7 +118,7 @@ Examples of tested behaviour include:
 - booking status labels are mapped to user-friendly values
 - empty request bodies are rejected before business logic runs
 
-### <span style="color:white;">Backend Integration-Style Testing</span>
+### Backend Integration-Style Testing
 Route-level tests were added using Ktor’s testing support to verify basic API behaviour such as:
 - admin authentication endpoint returns success with valid credentials
 - auth endpoint rejects empty payloads
@@ -126,10 +126,10 @@ Route-level tests were added using Ktor’s testing support to verify basic API 
 
 This gives confidence that route validation works as expected even before database-heavy logic is reached.
 
-## <span style="color:white;">Manual Testing</span>
+## Manual Testing
 Automated testing was supported by manual testing of the most important user journeys.
 
-### <span style="color:white;">Key Manual Journeys Tested</span>
+### Key Manual Journeys Tested
 - searching for flights
 - selecting fares and completing a booking
 - logging in and restoring a session
@@ -142,7 +142,7 @@ Automated testing was supported by manual testing of the most important user jou
 - exporting CSV data
 - viewing route maps in bookings and review pages
 
-### <span style="color:white;">Why Manual Testing Was Still Necessary</span>
+### Why Manual Testing Was Still Necessary
 Some aspects of the system are better checked manually, especially:
 - UI polish
 - layout and responsiveness
@@ -150,7 +150,7 @@ Some aspects of the system are better checked manually, especially:
 - error wording and clarity
 - smoothness of multi-step journeys
 
-## <span style="color:white;">Validation and Error Handling</span>
+## Validation and Error Handling
 A key part of quality assurance was checking how the system behaved with invalid or unexpected input.
 
 Examples include:
@@ -165,7 +165,7 @@ Examples include:
 
 This was important because the brief specifically expects testing to reduce unknown behaviour and ensure graceful handling of errors.
 
-## <span style="color:white;">Bugs Found and Fixed Through Testing</span>
+## Bugs Found and Fixed Through Testing
 Testing and manual verification helped identify and fix several issues during development. Examples include:
 - `Invalid booking payload` was traced to `flightId` being sent in the wrong format
 - some booking flow JSX had a `return outside of function` parser error
@@ -178,7 +178,7 @@ Testing and manual verification helped identify and fix several issues during de
 
 These fixes improved both correctness and usability.
 
-## <span style="color:white;">Security and Reliability Considerations</span>
+## Security and Reliability Considerations
 Testing also included checks related to reliability and basic security expectations.
 
 Examples:
@@ -190,7 +190,7 @@ Examples:
 
 Although the project uses a simplified custom token approach rather than production JWT or session security, testing still ensured that the implemented auth flow behaved consistently.
 
-## <span style="color:white;">Test Execution</span>
+## Test Execution
 Frontend tests were run using:
 
 ```bash
@@ -219,7 +219,7 @@ cd Frontend
 npm run build
 ```
 
-## <span style="color:white;">Outcomes</span>
+## Outcomes
 The testing work improved confidence in:
 - authentication flows
 - booking submission
@@ -231,7 +231,7 @@ The testing work improved confidence in:
 
 It also made the project easier to maintain, because new changes could be checked against existing automated tests.
 
-## <span style="color:white;">Limitations</span>
+## Limitations
 While testing coverage was improved, there are still areas that could be extended in future work:
 - more database-backed backend integration tests
 - deeper end-to-end automation
@@ -239,7 +239,7 @@ While testing coverage was improved, there are still areas that could be extende
 - higher coverage on admin workflows
 - fuller automated testing of the route map component
 
-## <span style="color:white;">Future Improvements</span>
+## Future Improvements
 Future testing improvements could include:
 - setting up a dedicated backend test database
 - adding CI to run tests automatically on pull requests
@@ -247,6 +247,6 @@ Future testing improvements could include:
 - adding more accessibility testing
 - increasing route-map and multi-leg booking test coverage
 
-## <span style="color:white;">Summary</span>
+## Summary
 Testing and quality assurance were an important part of development, not something added only at the end. The project used both automated and manual testing to validate functionality, improve reliability, and catch issues across the frontend and backend. This supported a more stable final system and demonstrated good software engineering practice.
 ```
