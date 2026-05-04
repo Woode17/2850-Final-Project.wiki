@@ -1,10 +1,10 @@
-Personas: 
+# Personas: 
 
-1)Role and context: 
+## 1) Role and context: 
 
 Emma Blake, 32 years old, she works as a consultant for a global company and is therefore a frequent flyer, flying 1-2 times per month. Works remotely, books flights from laptop and phone, often in a hurry between meetings. She needs to book a flight quickly for a client meeting next week. 
 
-Goal and success: 
+### Goal and success: 
 
     Book a flight in under 5 minutes with minimal friction. 
 
@@ -16,7 +16,7 @@ Goal and success:
 
     Loyalty and reward system for airlines 
 
-Pain Points: 
+### Pain Points: 
 
     Too many booking steps 
 
@@ -30,7 +30,7 @@ Pain Points:
 
     Quits if booking flight takes longer than 10 minutes  
 
-Constraints and non-goals: 
+### Constraints and non-goals: 
 
     Limited time 
 
@@ -42,11 +42,11 @@ Constraints and non-goals:
 
  
 
-2) Role and context: 
+## 2) Role and context: 
 
 Robert Lopez, 45 years old, single father looking to book a budget holiday for himself and his 2 kids during the school holidays. He books when he has spare time in the evening on his laptop. 
 
-Goal and success: 
+### Goal and success: 
 
     Book affordable flights for 3 people and ensure seats are together 
 
@@ -58,7 +58,7 @@ Goal and success:
 
     Done when seats secured for all passengers, booking saved, payment confirmed. 
 
-Pain Points: 
+### Pain Points: 
 
     Overcomplicated booking system 
 
@@ -70,7 +70,7 @@ Pain Points:
 
     Currently uses spreadsheet to manually compare airlines 
 
-Constraints and non-goals: 
+### Constraints and non-goals: 
 
     Fixed holiday dates 
 
@@ -82,11 +82,11 @@ Constraints and non-goals:
 
  
 
-3) Role and context: 
+## 3) Role and context: 
 
 Brian Davies, 21 years old, student looking for bargain tickets for travel in weekends. He checks and books flights with his phone when he is spare. 
 
-Goal and success: 
+### Goal and success: 
 
     List cheapest ticket in the future for all the destinations available/selected 
 
@@ -94,7 +94,7 @@ Goal and success:
 
     Push notification when cheap ticket is found 
 
-Pain Points: 
+### Pain Points: 
 
     Can only travel on weekends 
 
@@ -102,7 +102,7 @@ Pain Points:
 
     Hard to compare prices between different dates/destinations 
 
-Constraints and non-goals: 
+### Constraints and non-goals: 
 
     Limited budget 
 
@@ -116,7 +116,7 @@ Constraints and non-goals:
 
  
 
-4)Role and context: 
+## 4)Role and context: 
 
 Sarah Thompson, 28 years old. She is a marketing professional who travels internationally 3–4 times per month. She books flights primarily on her mobile device or tablet while on-the-go, sometimes between meetings or at the airport. 
 
@@ -130,7 +130,7 @@ Goals and success:
 
     Keep an overview of loyalty points and reward progress. 
 
-Pain Points: 
+### Pain Points: 
 
     Cannot easily select seat or meal preferences on mobile bookings. 
 
@@ -138,7 +138,7 @@ Pain Points:
 
     Multi-step booking processes are frustrating when short on time. 
 
-Constraints and non-goals: 
+### Constraints and non-goals: 
 
     Needs a mobile-friendly, fast, and intuitive interface. 
 
