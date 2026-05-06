@@ -3,11 +3,6 @@
 ## Overview
 This page evaluates the main technical decisions made during development of the flight booking system and explains how those decisions affected the final product. It also shows how the system evolved through iterative problem-solving, what alternatives were considered, and what lessons were learned from implementation and testing.
 
-The project was built to satisfy the COMP2850 specification for a flight booking system with:
-- a customer-facing booking system
-- an airline management system
-- a user interaction system for modifications, cancellations, complaints, and notifications-style feedback
-
 In addition to the basic specification, the project also explored enhanced functionality such as route visualisation and loyalty features.
 
 ## Development Approach
