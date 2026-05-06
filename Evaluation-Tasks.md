@@ -180,3 +180,20 @@
 **Target:** < 1 minute
 
 **Linked to:** *"As an airline administrator, I can generate visual reports of bookings, loyalty points, and popular routes, so that I can identify trends and improve customer services efficiently."*
+
+**Task 14: Approve or Reject Booking Modification Requests as an Administrator**
+
+**Scenario:**  
+You are a LeedsAir administrator reviewing incoming customer requests to modify existing bookings, such as date changes, seat upgrades, or cancellations that require approval.
+
+**Action:**  
+Click "Staff Login" in the footer and log in with administrator credentials. Navigate to the "Modification Requests" or "Manage Bookings" tab where pending requests are displayed. Select a request and review the booking details along with the requested changes. Approve or reject the request and, if required, include a note explaining the decision.
+
+**Success:**  
+The system displays a clear list of pending modification requests with relevant booking details. You are able to approve or reject a request successfully, and the request status updates immediately. A confirmation message is shown after the action is completed.
+
+**Target:**  
+< 1 minute  
+
+**Linked to:**  
+"As an airline administrator, I want to approve or reject booking modification requests so that customer changes can be processed properly."
