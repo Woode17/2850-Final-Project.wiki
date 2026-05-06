@@ -159,7 +159,7 @@ N/A
 |---------------------------------------------|---------|--------|----------------------------|
 | Populate database tables with flight data   | Enzo    | Done   | Structured DB              |
 | Implement flight scheduler logic in Ktor    | Chen    | Done   | Scheduling functional      |
-| Develop booking page logic                  | Hanning | Done   | Booking system operational |
+| Develop booking page logic                  | Hanning | Not Done| Booking system operational |
 
 
 ### New Actions
