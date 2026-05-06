@@ -1,6 +1,6 @@
 # User Stories
 
-## Epic 1: Flight Search and Booking
+## Flight Search and Booking
 
 ### Must Have
 
@@ -140,7 +140,7 @@ This supported the user interaction system part of the specification.
 **Justification**
 This was not strictly required by the minimum brief, but it strengthened the realism of the booking lifecycle.
 
-## Epic 3: Account and Loyalty
+## Account and Loyalty
 
 ### Should Have
 
@@ -180,7 +180,7 @@ This was a meaningful extension beyond the minimum system.
 **Justification**
 This extended the loyalty feature into a fuller user-facing system.
 
-## Epic 4: Management System
+## Management System
 
 ### Must Have
 
