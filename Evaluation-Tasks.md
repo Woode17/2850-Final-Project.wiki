@@ -167,6 +167,7 @@
 **Target:** < 30 seconds
 
 **Linked to:** *"As a frequent traveller, I can select and save my preferred seat and meal options during booking, so that I have a comfortable and consistent experience every time I fly."*
+
 ---
 
 ## Task 13: View Admin Reports as an Administrator
@@ -181,7 +182,9 @@
 
 **Linked to:** *"As an airline administrator, I can generate visual reports of bookings, loyalty points, and popular routes, so that I can identify trends and improve customer services efficiently."*
 
-**Task 14: Approve or Reject Booking Modification Requests as an Administrator**
+---
+
+## Task 14: Approve or Reject Booking Modification Requests as an Administrator**
 
 **Scenario:**  
 You are a LeedsAir administrator reviewing incoming customer requests to modify existing bookings, such as date changes, seat upgrades, or cancellations that require approval.
