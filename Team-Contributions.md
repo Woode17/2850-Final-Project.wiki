@@ -24,3 +24,11 @@ Ted Ward
 - Added a visual route map feature to `My Bookings` and `Review & Pay`, supported by airport coordinate data.
 - Improved frontend and backend reliability through API fixes, CORS support, and clearer error handling.
 - Added automated frontend and backend tests, and expanded the wiki with testing, API, known issues, and sprint documentation.
+- Optimised admin booking performance by bulk-loading related booking data instead of repeatedly querying per booking.
+- Fixed backend tests and added stronger route-level integration tests for auth, bookings, and admin validation.
+- Improved homepage destination recommendations so only routes with real live flight data are shown.
+- Removed broken static recommendations such as Dubai when no matching flight data exists.
+- Added a more professional site footer with an About LeedsAir section and support/platform links.
+- Improved the admin modifications tab by moving the change-tracking summary above the modification requests list.
+- Added clearer extras descriptions directly inside extras cards/buttons in booking and manage-booking flows.
+- Fixed frontend text/encoding issues such as broken pound signs and other malformed characters.
