@@ -82,7 +82,7 @@ This document contains the evaluation findings from two participants testing the
 ### 3. Admin Page Loading Performance
 **Finding:** Admin page takes over a minute to load because it searches and refreshes each item individually.
  
-**Solution:** Optimized the loading mechanism:
+**Solution:** Optimised the loading mechanism:
 - Changed backend to collect all booking and user IDs first
 - Build the search results at once instead of refreshing individually
 - Significantly reduced initial load time
