@@ -115,7 +115,7 @@ This document contains the WCAG accessibility testing checklist for the flight b
  
 ---
  
-## Issues Fixed - Detailed Mapping
+## Issues Fixed
  
 ### K1: 2.1.1 All actions keyboard accessible
 **Initial Status:** FAIL - Departure date not accessible  
