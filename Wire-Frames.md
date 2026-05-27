@@ -12,6 +12,9 @@ The main wireframes were created in Miro.
 Miro board:
 https://miro.com/app/live-embed/uXjVGubgiV0=/?embedMode=view_only_without_ui&moveToViewport=3857%2C-2764%2C10240%2C4408&embedId=560185262038
 
+Alternate Image:
+<img width="2961" height="759" alt="My First Board (2)" src="https://github.com/user-attachments/assets/c706114d-d1bc-430a-9a0c-deb3fe41fd65" />
+
 ## Purpose of the Wireframes
 The wireframes were used to:
 - plan the layout of key pages before implementation
